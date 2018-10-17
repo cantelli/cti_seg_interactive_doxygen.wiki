@@ -1,2 +1,2 @@
 Welcome to the cti_seg_interactive_doxygen wiki!<br>
-[toto](index)
+[toto](index.html "ALT_TEXT")
